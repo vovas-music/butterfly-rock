@@ -7,7 +7,7 @@ On the site: https://vovazakharov.com/music/butterfly-rock
 ## Files
 
 - `butterfly-rock_mix.mp3` — the mix, unmastered: what the master was made from.
-- `butterfly-rock.mp3` — the master. The mix survives only as an mp3, so the master is one too.
+- `Полуживые - Бабочка.mp3` — the master. The mix survives only as an mp3, so the master is one too.
 - `mastering/` — the script that made the master: `master.py`, the `spectrum.py` it imports, and their `requirements.txt`.
 
 ## How it was mastered
